@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E2A5B,100:9D8DF1&height=200&section=header&text=Tazkia&fontSize=60&fontColor=FFFFFF&fontAlignY=38" width="100%" alt="Header Tazkia" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E2A5B,100:9D8DF1&height=200&section=header&text=Tazkia+Nafisa&fontSize=60&fontColor=FFFFFF&fontAlignY=38" width="100%" alt="Header:Tazkia" />
  
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=800&color=7C6BD6&center=true&vCenter=true&width=500&lines=+Hi+There!;Always+learning+always+building;Let's+build+something+beutiful+together!" alt="Sapaan" />
  
