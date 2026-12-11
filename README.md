@@ -8,10 +8,10 @@
  
 ## 👩‍💻 About me
  
-I' am **Tazkia Nafisa.** I'm **Early Childhood Educator** has a interested on **EduTech, Psychology & Administration**.
+I' am **Tazkia Nafisa.** I'm **Early Childhood Educator** has a interested on **EduTech & Psychology**.
  
 - 🌱 Currently studying: **Edu Tech** | **Psychology**
-- 📍 Resident of: **Indonesia** **_but a soon i'll be_** **Switzerland** 🤙
+
  
 ## 🎓 Pendidikan
  
