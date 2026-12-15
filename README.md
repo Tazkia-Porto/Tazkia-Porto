@@ -29,10 +29,7 @@ I' am **Tazkia Nafisa.** I'm **Early Childhood Educator** has a interested on **
 
 **Language:** Indonesia (100%), English
 
-</div> 
-<a href="https://Canva.com/in/"><img src="https://img.shields.io/badge/Canva-0A66C2?style=for-the-badge" alt="Canva" /></a>
-<a href="https://Capcut"><img src="https://img.shields.io/badge/CapCut-F2F2F2?style=for-the-badge" alt="Capcut" /></a>
- 
+
 ## 📫 Contact me
  
 <div align="center">
