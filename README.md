@@ -37,7 +37,6 @@ I' am **Tazkia Nafisa.** I'm **Early Childhood Educator** has a interested on **
 <a href="mailto:itazkianafisa@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://wa.me/62XXXXXXXXXXX"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <a href="https://linkedin.com/in/tazkianafisailmi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=in&logocolor=white" alt="In" /></a>
-<a href="https://instagram.com/tazkia.nfsilmi"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F51FF,100:0072FF&height=100&section=footer" width="100%" alt="" />
  
